@@ -6,9 +6,9 @@
   {
    "who": "narr",
    "scene": "title",
-   "text": "Le Monde de Lulu. Épisode dix : le gâteau surprise !",
+   "text": "Le Monde de Lulu. Épisode deux : le gâteau surprise !",
    "title": "Le Monde de Lulu",
-   "subtitle": "Épisode 10 · Le gâteau surprise",
+   "subtitle": "Épisode 2 · Le gâteau surprise",
    "chars": [
     "lulu"
    ],
@@ -217,5 +217,6 @@
     }
    ]
   }
- ]
+ ],
+ "number": 2
 }

@@ -516,11 +516,9 @@ def render(ep, out_mp4, scenes_module=None):
     return total
 
 if __name__ == "__main__":
-    import importlib.util
     ep = load_episode(sys.argv[1])
-    sm = os.path.join(HERE, "scenes_lulu.py")
-    spec = importlib.util.spec_from_file_location("scenes_lulu", sm); mod = importlib.util.module_from_spec(spec)
+    sys.path.insert(0, HERE)
     sys.modules["lulu_engine"] = sys.modules[__name__]
-    spec.loader.exec_module(mod)
+    import scenes_lulu, scenes_more  # noqa
     d = render(ep, sys.argv[2])
     print("duree", round(d, 1))
