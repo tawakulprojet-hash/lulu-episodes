@@ -23,3 +23,8 @@ Ligne : `{"who": "lulu|titou|maman|prof|papa|narr", "scene": "...", "stage": 0, 
 5. Vérifier : durée 55–95 s, volume moyen ≈ -19 dB, quelques images (ffmpeg) sans défaut.
 6. Mettre à jour `state.json` (+1), commit, push sur main.
 7. Windsor `youtube_upload_video` (compte de la chaîne **Le Monde de Lulu**, `made_for_kids: true`) depuis `https://raw.githubusercontent.com/tawakulprojet-hash/lulu-episodes/main/videos/episode_NN.mp4`.
+
+# Cycle quotidien (1 envoi YouTube par jour, plan gratuit Windsor)
+`state.json` : `next_episode` (numéro de la prochaine histoire à écrire), `pending_upload` (épisodes déjà fabriqués dans `videos/` mais pas encore envoyés), `uploaded`.
+Chaque jour : (A) envoyer le plus ancien épisode de `pending_upload` (public, made_for_kids true), le retirer de la liste et l'ajouter à `uploaded` ; (B) fabriquer l'épisode `next_episode` pour le lendemain, l'ajouter à `pending_upload`, incrémenter `next_episode`, commit + push.
+Si l'envoi échoue (quota), ne rien retirer de `pending_upload`.
