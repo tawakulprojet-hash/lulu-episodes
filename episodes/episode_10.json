@@ -1,0 +1,221 @@
+{
+ "title": "Le gâteau surprise",
+ "seed": 10,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode dix : le gâteau surprise !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 10 · Le gâteau surprise",
+   "chars": [
+    "lulu"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "kitchen",
+   "stage": 0,
+   "wave": true,
+   "text": "Bonjour mes amis ! Aujourd'hui, c'est l'anniversaire de Titou !"
+  },
+  {
+   "who": "lulu",
+   "scene": "kitchen",
+   "stage": 0,
+   "text": "Je vais lui préparer un gâteau surprise !"
+  },
+  {
+   "who": "maman",
+   "scene": "kitchen",
+   "stage": 0,
+   "text": "Quelle bonne idée, Lulu ! Je vais t'aider."
+  },
+  {
+   "who": "lulu",
+   "scene": "kitchen",
+   "stage": 0,
+   "text": "Allez, on met nos tabliers et c'est parti !"
+  },
+  {
+   "who": "maman",
+   "scene": "kitchen",
+   "stage": 1,
+   "text": "D'abord, il nous faut des œufs. On les compte ensemble ?",
+   "sfx": [
+    {
+     "at": 0.8,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "kitchen",
+   "stage": 1,
+   "song": true,
+   "text": "Un œuf, deux œufs, trois œufs, hop ! On les casse tous ensemble !",
+   "sfx": [
+    {
+     "at": 0.2,
+     "k": "pop"
+    },
+    {
+     "at": 0.5,
+     "k": "pop"
+    },
+    {
+     "at": 0.8,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "kitchen",
+   "stage": 2,
+   "text": "Maintenant, la farine ! Pouf, pouf, pouf !",
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "poof"
+    },
+    {
+     "at": 0.7,
+     "k": "poof"
+    },
+    {
+     "at": 0.9,
+     "k": "poof"
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "kitchen",
+   "stage": 3,
+   "text": "Et un peu de sucre, pour que ce soit bien doux !",
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "whoosh"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "kitchen",
+   "stage": 4,
+   "song": true,
+   "text": "On mélange, on mélange, tourne, tourne, tourne le fouet !"
+  },
+  {
+   "who": "narr",
+   "scene": "kitchen",
+   "stage": 5,
+   "text": "Et hop ! Le gâteau file au four.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "whoosh"
+    },
+    {
+     "at": 0.95,
+     "k": "ding"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "kitchen",
+   "stage": 6,
+   "text": "Chut... Il faut attendre. Un, deux, trois, quatre, cinq !",
+   "sfx": [
+    {
+     "at": 0.95,
+     "k": "ding"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "living",
+   "stage": 1,
+   "text": "Coucou ! Mmh, qu'est-ce que ça sent bon ici ?"
+  },
+  {
+   "who": "lulu",
+   "scene": "living",
+   "stage": 2,
+   "text": "Surprise ! Joyeux anniversaire, Titou !",
+   "sfx": [
+    {
+     "at": 0.0,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "living",
+   "stage": 2,
+   "text": "Oh ! Un gâteau ! Merci Lulu, tu es ma meilleure amie !"
+  },
+  {
+   "who": "maman",
+   "scene": "living",
+   "stage": 3,
+   "song": true,
+   "text": "Titou a un an de plus, hourra, hourra ! Tous ses amis sont là pour lui chanter ça !"
+  },
+  {
+   "who": "titou",
+   "scene": "living",
+   "stage": 4,
+   "text": "Je fais un vœu... Et je souffle les bougies !",
+   "sfx": [
+    {
+     "at": 0.55,
+     "k": "blow"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "living",
+   "stage": 4,
+   "text": "Hourra ! Il y a une part de gâteau pour tout le monde !"
+  },
+  {
+   "who": "maman",
+   "scene": "living",
+   "stage": 4,
+   "text": "Et maintenant, à table, mes petits lapins !"
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Titou ! Et à demain pour une nouvelle aventure avec Lulu !",
+   "title": "À demain !",
+   "subtitle": "Abonne-toi · Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou",
+    "maman"
+   ],
+   "sfx": [
+    {
+     "at": 0.0,
+     "k": "tada"
+    }
+   ]
+  }
+ ]
+}
