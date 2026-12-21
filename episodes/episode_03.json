@@ -1,0 +1,259 @@
+{
+ "title": "La pluie et l'arc-en-ciel",
+ "seed": 3,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode trois : la pluie et l'arc-en-ciel !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 3 · La pluie et l'arc-en-ciel",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Bonjour mes amis ! Titou et moi, on joue dans le jardin.",
+   "stage": 0,
+   "wave": true,
+   "props": [
+    {
+     "k": "ball",
+     "x": 900,
+     "y": 600,
+     "from": 0
+    },
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    },
+    {
+     "k": "butterfly",
+     "x": 600,
+     "y": 250,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Oh, regarde Lulu, le ciel devient tout gris !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "ball",
+     "x": 900,
+     "y": 600,
+     "from": 0
+    },
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Plic, ploc ! Ce sont des gouttes de pluie !",
+   "stage": 1,
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "pop"
+    }
+   ],
+   "props": [
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "living",
+   "text": "Vite, mes petits lapins, rentrez à la maison !",
+   "stage": 0
+  },
+  {
+   "who": "titou",
+   "scene": "living",
+   "text": "Oh non, je voulais jouer dehors...",
+   "stage": 0
+  },
+  {
+   "who": "maman",
+   "scene": "living",
+   "text": "Ne sois pas triste, Titou. La pluie fait pousser les fleurs !",
+   "stage": 0
+  },
+  {
+   "who": "lulu",
+   "scene": "living",
+   "text": "Moi, j'ai une idée ! On va chanter pour la pluie !",
+   "stage": 0
+  },
+  {
+   "who": "lulu",
+   "scene": "living",
+   "text": "Plic, ploc, plic, ploc, la pluie tombe sur le toit. Plic, ploc, plic, ploc, les fleurs boivent, c'est très bien !",
+   "song": true,
+   "stage": 0,
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "living",
+   "text": "Plic, ploc, plic, ploc, moi, je danse comme ça ! Plic, ploc, plic, ploc, tout le monde saute avec moi !",
+   "song": true,
+   "stage": 0
+  },
+  {
+   "who": "maman",
+   "scene": "living",
+   "text": "Bravo, c'est une jolie chanson. Regardez par la fenêtre !",
+   "stage": 0
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Oh ! La pluie s'arrête et le soleil revient !",
+   "stage": 1,
+   "props": [
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Regarde, Titou ! Un arc-en-ciel !",
+   "stage": 2,
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "tada"
+    }
+   ],
+   "props": [
+    {
+     "k": "rainbow",
+     "x": 640,
+     "y": 260,
+     "from": 2
+    },
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    },
+    {
+     "k": "butterfly",
+     "x": 900,
+     "y": 300,
+     "from": 2
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Rouge, orange, jaune, vert, bleu, violet ! Comme il est beau !",
+   "stage": 2,
+   "props": [
+    {
+     "k": "rainbow",
+     "x": 640,
+     "y": 260,
+     "from": 2
+    },
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Merci la pluie ! Sans toi, il n'y aurait pas d'arc-en-ciel !",
+   "stage": 2,
+   "props": [
+    {
+     "k": "rainbow",
+     "x": 640,
+     "y": 260,
+     "from": 2
+    },
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    }
+   ],
+   "confetti": true
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "text": "Après la pluie, il y a toujours du beau temps. Allons goûter, mes petits lapins !",
+   "stage": 2,
+   "props": [
+    {
+     "k": "rainbow",
+     "x": 640,
+     "y": 260,
+     "from": 2
+    },
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! À demain pour une nouvelle aventure !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou"
+   ]
+  }
+ ]
+}
