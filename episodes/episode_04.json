@@ -1,0 +1,483 @@
+{
+ "title": "Bonne nuit, petite étoile",
+ "seed": 4,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode quatre : bonne nuit, petite étoile !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 4 · Bonne nuit, petite étoile",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "text": "Bonsoir mes amis ! Il est l'heure d'aller au lit.",
+   "stage": 0,
+   "wave": true,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "text": "Je n'ai pas envie de dormir, Lulu. Je n'ai pas sommeil !",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "text": "Viens, mon petit Titou. Je te fais un gros câlin.",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "text": "Mais j'ai un peu peur du noir...",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "text": "Regarde par la fenêtre, Titou ! Une petite étoile brille !",
+   "stage": 1,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 200,
+     "from": 1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "ding"
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "text": "Oh ! Elle est toute petite, mais elle brille fort !",
+   "stage": 1,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 200,
+     "from": 1
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "text": "Elle veille sur toi toute la nuit, mon lapin.",
+   "stage": 1,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 200,
+     "from": 1
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "text": "Moi, j'ai une chanson pour toi. Écoute bien !",
+   "stage": 1,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 200,
+     "from": 1
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "text": "Petite étoile, brille, brille, dans le ciel tout doux. Petite étoile, brille, brille, bonne nuit à tous.",
+   "stage": 1,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 200,
+     "from": 1
+    }
+   ],
+   "song": true,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "text": "Petite étoile, brille, brille, je ferme les yeux. Petite étoile, brille, brille, je dors comme un bébé heureux.",
+   "stage": 2,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 200,
+     "from": 1
+    }
+   ],
+   "song": true,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "text": "Bravo, c'est une jolie berceuse. Tu es prêt à dormir ?",
+   "stage": 2,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 200,
+     "from": 1
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "text": "Oui Maman. Je n'ai plus peur, car l'étoile est là.",
+   "stage": 2,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 200,
+     "from": 1
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "text": "Bonne nuit, Titou. Fais de beaux rêves !",
+   "stage": 2,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 200,
+     "from": 1
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "text": "Bonne nuit, mes petits lapins. Je vous aime très fort.",
+   "stage": 2,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 200,
+     "from": 1
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "text": "Bonne nuit... zzz... zzz...",
+   "stage": 3,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 200,
+     "from": 1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "blow"
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 440,
+     "f": 1
+    },
+    {
+     "n": "maman",
+     "x": 590,
+     "f": 1
+    }
+   ]
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! Bonne nuit, et à demain pour une nouvelle aventure !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou"
+   ]
+  }
+ ]
+}
