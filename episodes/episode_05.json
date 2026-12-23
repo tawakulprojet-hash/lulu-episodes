@@ -1,0 +1,551 @@
+{
+ "number": 5,
+ "title": "Les cinq ballons",
+ "seed": 5,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode cinq : les cinq ballons !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 5 · Les cinq ballons",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Bonjour mes amis ! Aujourd'hui, c'est la fête dans le jardin !",
+   "stage": 0,
+   "wave": true,
+   "props": [
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    },
+    {
+     "k": "butterfly",
+     "x": 600,
+     "y": 250,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "text": "Voici des ballons pour vous, mes petits lapins !",
+   "stage": 0,
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "pop"
+    }
+   ],
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 910,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 980,
+     "y": 300,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Oh merci Maman ! Ils sont tout beaux ! Comptons-les ensemble !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 910,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 980,
+     "y": 300,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Un, deux, trois, quatre, cinq ! Il y a cinq ballons !",
+   "stage": 0,
+   "count": 5,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 910,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 980,
+     "y": 300,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Cinq ballons ! Moi, je veux tous les garder !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 910,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 980,
+     "y": 300,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Mais Titou, on peut partager. C'est plus gentil !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 910,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 980,
+     "y": 300,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "D'accord. Lulu, s'il te plaît, tu veux un ballon ?",
+   "stage": 0,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 910,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 980,
+     "y": 300,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Oui, merci Titou ! Voilà un ballon pour toi aussi !",
+   "stage": 0,
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "boing"
+    }
+   ],
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 910,
+     "y": 340,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "text": "Bravo ! Quand on partage, tout le monde est content.",
+   "stage": 0,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Maman, on a un ballon pour toi aussi !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "text": "Oh, merci mes chéris ! Quel joli cadeau !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "ding"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "J'ai une chanson pour nos ballons. Écoutez !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Ballon rouge, ballon bleu, on partage tous les deux. Ballon jaune, ballon vert, la joie vole dans les airs.",
+   "stage": 0,
+   "song": true,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 910,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 980,
+     "y": 300,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Partager, c'est super ! Merci Lulu, merci Maman !",
+   "stage": 0,
+   "confetti": true,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 910,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 980,
+     "y": 300,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "text": "Allez, tout le monde dans la danse. Un, deux, trois, on saute !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 770,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 840,
+     "y": 300,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 910,
+     "y": 340,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 980,
+     "y": 300,
+     "from": 0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! Merci de partager. À demain pour une nouvelle aventure !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou",
+    "maman"
+   ]
+  }
+ ]
+}
