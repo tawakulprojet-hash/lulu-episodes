@@ -1,0 +1,346 @@
+{
+ "number": 6,
+ "title": "Le château de sable",
+ "seed": 6,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode six : le château de sable !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 6 · Le château de sable",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "beach",
+   "text": "Bonjour mes amis ! Aujourd'hui, nous allons à la plage !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "shell",
+     "x": 300,
+     "y": 640,
+     "from": 0
+    },
+    {
+     "k": "bird",
+     "x": 1000,
+     "y": 150,
+     "from": 0
+    }
+   ],
+   "wave": true
+  },
+  {
+   "who": "titou",
+   "scene": "beach",
+   "text": "Youpi ! Je veux faire un grand château de sable !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "shell",
+     "x": 300,
+     "y": 640,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "beach",
+   "text": "Bonne idée, mes chéris. Je vous regarde depuis mon parasol.",
+   "stage": 0,
+   "props": [
+    {
+     "k": "umbrella",
+     "x": 1100,
+     "y": 560,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "beach",
+   "text": "Un peu de sable, encore un peu... Et voilà la tour !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "sandcastle",
+     "x": 640,
+     "y": 600,
+     "from": 0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "beach",
+   "text": "Oh non ! Une grosse vague a tout mouillé. Mon château est tombé !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "fish",
+     "x": 1000,
+     "y": 420,
+     "from": 0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.6,
+     "k": "whoosh"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "beach",
+   "text": "Je suis triste, Lulu. Je ne veux plus jouer.",
+   "stage": 0
+  },
+  {
+   "who": "lulu",
+   "scene": "beach",
+   "text": "Ce n'est pas grave, Titou. On peut le refaire ensemble !",
+   "stage": 0
+  },
+  {
+   "who": "maman",
+   "scene": "beach",
+   "text": "Bravo Lulu, c'est gentil d'aider ton frère. Prenez un seau !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "umbrella",
+     "x": 1100,
+     "y": 560,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "beach",
+   "text": "D'accord ! Cette fois, on le fait plus loin de l'eau.",
+   "stage": 0,
+   "props": [
+    {
+     "k": "sandcastle",
+     "x": 640,
+     "y": 600,
+     "from": 0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.4,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "beach",
+   "text": "Regarde, un petit crabe nous dit bonjour !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "crab",
+     "x": 900,
+     "y": 660,
+     "from": 0
+    },
+    {
+     "k": "sandcastle",
+     "x": 640,
+     "y": 600,
+     "from": 0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "boing"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "beach",
+   "text": "Bonjour monsieur le crabe ! Tu veux voir notre château ?",
+   "stage": 0,
+   "props": [
+    {
+     "k": "crab",
+     "x": 900,
+     "y": 660,
+     "from": 0
+    },
+    {
+     "k": "sandcastle",
+     "x": 640,
+     "y": 600,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "beach",
+   "text": "Je mets un coquillage sur le toit. Il est tout beau !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "shell",
+     "x": 640,
+     "y": 520,
+     "from": 0
+    },
+    {
+     "k": "sandcastle",
+     "x": 640,
+     "y": 600,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "beach",
+   "text": "Notre château est fini ! Il est grand et solide !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "sandcastle",
+     "x": 640,
+     "y": 600,
+     "from": 0
+    },
+    {
+     "k": "shell",
+     "x": 640,
+     "y": 520,
+     "from": 0
+    },
+    {
+     "k": "crab",
+     "x": 900,
+     "y": 660,
+     "from": 0
+    }
+   ],
+   "confetti": true,
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "beach",
+   "text": "J'ai une chanson pour notre château. Écoutez !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "sandcastle",
+     "x": 640,
+     "y": 600,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "beach",
+   "text": "Petit château de sable, on le fait main dans la main. Si la vague vient le prendre, on recommence demain !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "sandcastle",
+     "x": 640,
+     "y": 600,
+     "from": 0
+    },
+    {
+     "k": "shell",
+     "x": 640,
+     "y": 520,
+     "from": 0
+    }
+   ],
+   "song": true
+  },
+  {
+   "who": "titou",
+   "scene": "beach",
+   "text": "Merci Lulu. Avec toi, tout est plus facile !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "sandcastle",
+     "x": 640,
+     "y": 600,
+     "from": 0
+    },
+    {
+     "k": "shell",
+     "x": 640,
+     "y": 520,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "beach",
+   "text": "Quand on s'aide, on n'abandonne jamais. Je suis fière de vous !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "sandcastle",
+     "x": 640,
+     "y": 600,
+     "from": 0
+    },
+    {
+     "k": "umbrella",
+     "x": 1100,
+     "y": 560,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! On recommence quand c'est difficile. À demain pour une nouvelle aventure !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou",
+    "maman"
+   ]
+  }
+ ]
+}
