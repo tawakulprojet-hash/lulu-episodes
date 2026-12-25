@@ -1,0 +1,223 @@
+{
+ "number": 7,
+ "title": "La petite graine",
+ "seed": 7,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode sept : la petite graine !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 7 · La petite graine",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Bonjour mes amis ! Aujourd'hui, nous allons au jardin !",
+   "wave": true,
+   "props": [
+    {
+     "k": "butterfly",
+     "x": 600,
+     "y": 250,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Regardez, j'ai une petite graine pour vous deux.",
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Oh ! Elle est toute petite. Qu'est-ce que c'est ?"
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "stage": 0,
+   "text": "C'est une graine de fleur. Il faut la planter dans la terre."
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Je fais un petit trou avec mes pattes. Voilà !",
+   "sfx": [
+    {
+     "at": 0.4,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Dans le trou, la graine dort. Bonne nuit, petite graine !"
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Maintenant, il faut de l'eau. Une goutte, deux gouttes, trois gouttes !",
+   "count": 3,
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "blow"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Je veux voir la fleur tout de suite ! Où est-elle ?"
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Il faut être patient, mon lapin. Les fleurs poussent doucement."
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Alors on attend en chantant une petite chanson !"
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Petite graine, petite graine, dors bien, dors bien. Le soleil et l'eau te rendent grande demain.",
+   "song": true
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Petite graine, petite graine, grandis, grandis. Une jolie fleur va naître, quelle joie, quelle joie !",
+   "song": true,
+   "props": [
+    {
+     "k": "bird",
+     "x": 1000,
+     "y": 150,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 1,
+   "text": "Regarde, Titou ! Une petite tige verte sort de la terre !",
+   "props": [
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "ding"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 2,
+   "text": "Oh ! Et maintenant, une belle fleur toute rouge !",
+   "props": [
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    },
+    {
+     "k": "butterfly",
+     "x": 600,
+     "y": 250,
+     "from": 0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "tada"
+    }
+   ],
+   "confetti": true
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Bravo mes chéris ! Grâce à votre patience, la fleur est née.",
+   "props": [
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Merci Maman ! Attendre, c'est un peu long, mais c'est joli !",
+   "props": [
+    {
+     "k": "flower",
+     "x": 200,
+     "y": 610,
+     "from": 0
+    }
+   ],
+   "wave": true
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! Merci de partager. À demain pour une nouvelle aventure !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou",
+    "maman"
+   ]
+  }
+ ]
+}
