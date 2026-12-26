@@ -1,0 +1,240 @@
+{
+ "number": 8,
+ "title": "Le bonhomme de neige",
+ "seed": 8,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode huit : le bonhomme de neige !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 8 · Le bonhomme de neige",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Bonjour mes amis ! Aujourd'hui, il fait très froid dehors !",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1,
+     "acc": "scarf",
+     "wave": true
+    },
+    {
+     "n": "titou",
+     "x": 820,
+     "f": -1,
+     "acc": "scarf"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Regarde, Lulu ! Il y a de la neige partout ! C'est tout blanc !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "star",
+     "x": 300,
+     "y": 120,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "text": "Mettez vos écharpes, mes chéris. Il ne faut pas avoir froid.",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "maman",
+     "x": 300,
+     "f": 1,
+     "acc": "scarf"
+    },
+    {
+     "n": "lulu",
+     "x": 640,
+     "f": 1,
+     "acc": "scarf"
+    },
+    {
+     "n": "titou",
+     "x": 960,
+     "f": -1,
+     "acc": "scarf"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Allons faire un bonhomme de neige ! Je roule une grosse boule.",
+   "stage": 0,
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "whoosh"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Moi, je fais une boule plus petite pour la tête. Hop !",
+   "stage": 0,
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Un, deux, trois ! On met la tête sur le corps !",
+   "stage": 0,
+   "count": 3,
+   "sfx": [
+    {
+     "at": 0.6,
+     "k": "boing"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Il est trop grand. Il me regarde de haut !",
+   "stage": 0,
+   "props": [
+    {
+     "k": "balloon",
+     "x": 1050,
+     "y": 260,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "text": "Il lui faut un nez. Tenez, voici une carotte !",
+   "stage": 0
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Merci Maman ! Et deux petits cailloux pour les yeux.",
+   "stage": 0,
+   "sfx": [
+    {
+     "at": 0.4,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Brrr ! Il a encore froid, notre bonhomme. Je lui prête mon écharpe !",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "titou",
+     "x": 820,
+     "f": -1,
+     "acc": "scarf"
+    },
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1,
+     "acc": "hat"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Moi, je lui donne mon chapeau. Voilà, il est tout beau !",
+   "stage": 0,
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "ding"
+    }
+   ],
+   "confetti": true
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "text": "Bravo ! Quand on partage, on a tous chaud au coeur.",
+   "stage": 0
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "J'ai une chanson pour notre ami. Écoutez !",
+   "stage": 0
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Petit bonhomme blanc, tu as un nez orange. Avec ton chapeau, tu es si content. La neige tombe doucement, on rit tous ensemble !",
+   "stage": 0,
+   "song": true,
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 200,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Merci Lulu. Avec toi, il fait chaud même en hiver !",
+   "stage": 0
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Allons boire un chocolat chaud avec Maman !",
+   "stage": 0
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! Merci de partager. À demain pour une nouvelle aventure !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou",
+    "maman"
+   ],
+   "confetti": true
+  }
+ ]
+}
