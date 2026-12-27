@@ -1,0 +1,471 @@
+{
+ "number": 9,
+ "title": "Le grand rangement",
+ "seed": 9,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode neuf : le grand rangement !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 9 · Le grand rangement",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Bonjour mes amis ! Aujourd'hui, nous jouons dans le jardin !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1,
+     "wave": true
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "ball",
+     "x": 560,
+     "y": 610,
+     "from": 0
+    },
+    {
+     "k": "book",
+     "x": 700,
+     "y": 610,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Oh là là ! Il y a des jouets partout ! Quel grand désordre !",
+   "props": [
+    {
+     "k": "ball",
+     "x": 560,
+     "y": 610,
+     "from": 0
+    },
+    {
+     "k": "book",
+     "x": 700,
+     "y": 610,
+     "from": 0
+    },
+    {
+     "k": "balloon",
+     "x": 300,
+     "y": 300,
+     "from": 0
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Les jouets sont fatigués, mes chéris. Ils veulent rentrer dans leur boîte.",
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "pop"
+    }
+   ],
+   "cast": [
+    {
+     "n": "maman",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "lulu",
+     "x": 640,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 980,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "D'accord Maman ! Nous allons ranger ensemble. Un, deux, trois, on y va !",
+   "count": 3,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Moi, je range les livres sur l'étagère. Doucement, doucement !",
+   "props": [
+    {
+     "k": "book",
+     "x": 700,
+     "y": 610,
+     "from": 0
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Moi, je mets la balle dans la boîte. Hop ! Elle est rentrée !",
+   "sfx": [
+    {
+     "at": 0.4,
+     "k": "boing"
+    }
+   ],
+   "props": [
+    {
+     "k": "ball",
+     "x": 560,
+     "y": 610,
+     "from": 0
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Je ne peux pas attraper le ballon. Il est trop haut pour moi.",
+   "props": [
+    {
+     "k": "balloon",
+     "x": 700,
+     "y": 250,
+     "from": 0
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Je vais t'aider, Titou ! Ensemble, c'est plus facile !",
+   "sfx": [
+    {
+     "at": 0.4,
+     "k": "whoosh"
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Quelle belle entraide ! Vous êtes de très bons rangeurs.",
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 0
+    }
+   ],
+   "cast": [
+    {
+     "n": "maman",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "lulu",
+     "x": 640,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 980,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Alors on chante pour ranger plus vite !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Range, range, range, un jouet par un jouet. Toc, toc, dans la boîte, tout est bien rangé.",
+   "song": true,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Range, range, range, un petit pas, deux petits pas. Merci les amis, la chambre est jolie.",
+   "song": true,
+   "props": [
+    {
+     "k": "star",
+     "x": 400,
+     "y": 200,
+     "from": 0
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Regarde, Titou ! Il ne reste plus rien par terre !",
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "ding"
+    }
+   ],
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Ta chambre est toute propre ! Elle brille comme une étoile !",
+   "props": [
+    {
+     "k": "star",
+     "x": 400,
+     "y": 200,
+     "from": 0
+    },
+    {
+     "k": "star",
+     "x": 900,
+     "y": 260,
+     "from": 0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "tada"
+    }
+   ],
+   "confetti": true,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Bravo mes chéris ! Quand on range ensemble, c'est un vrai plaisir.",
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 0
+    }
+   ],
+   "cast": [
+    {
+     "n": "maman",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "lulu",
+     "x": 640,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 980,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Merci Maman ! Maintenant, on peut jouer encore plus longtemps !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! Merci de partager. À demain pour une nouvelle aventure !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou",
+    "maman"
+   ]
+  }
+ ]
+}
