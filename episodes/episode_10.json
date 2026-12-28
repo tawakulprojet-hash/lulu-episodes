@@ -1,0 +1,486 @@
+{
+ "number": 10,
+ "title": "Le petit oiseau",
+ "seed": 10,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode dix : le petit oiseau !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 10 · Le petit oiseau",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Bonjour mes amis ! Il fait froid, mais nous jouons dans le jardin !",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1,
+     "acc": "scarf",
+     "wave": true
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1,
+     "acc": "scarf"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Regarde, Lulu ! Il y a un petit oiseau sur la branche !",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "bird",
+     "x": 640,
+     "y": 260,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Oh, il tremble. Il a froid, le pauvre petit !",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "bird",
+     "x": 640,
+     "y": 260,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Que faire, Lulu ? Je voudrais l'aider.",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "bird",
+     "x": 640,
+     "y": 260,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "text": "Les oiseaux ont faim en hiver, mes chéris. Vous pouvez leur donner un peu de graines.",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "maman",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "lulu",
+     "x": 640,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 980,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "bird",
+     "x": 900,
+     "y": 260,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Bonne idée, Maman ! Je cours chercher des graines !",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "whoosh"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Moi, je prépare une petite assiette douce et propre.",
+   "stage": 1,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "shell",
+     "x": 640,
+     "y": 640,
+     "from": 1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Voilà les graines ! Une, deux, trois, quatre, cinq !",
+   "stage": 1,
+   "count": 5,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "shell",
+     "x": 640,
+     "y": 640,
+     "from": 1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Chut, doucement. Ne bougeons pas, pour ne pas lui faire peur.",
+   "stage": 1,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "shell",
+     "x": 640,
+     "y": 640,
+     "from": 1
+    },
+    {
+     "k": "bird",
+     "x": 900,
+     "y": 260,
+     "from": 1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Piou, piou, piou, petit oiseau, viens manger, c'est un cadeau. Piou, piou, piou, des graines pour toi, tu n'auras plus froid.",
+   "stage": 2,
+   "song": true,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "shell",
+     "x": 640,
+     "y": 640,
+     "from": 1
+    },
+    {
+     "k": "bird",
+     "x": 800,
+     "y": 400,
+     "from": 2
+    },
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 230,
+     "from": 2
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Piou, piou, piou, petit ami, reviens demain, c'est promis. Piou, piou, piou, dans le jardin, tu auras toujours à manger.",
+   "stage": 2,
+   "song": true,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "shell",
+     "x": 640,
+     "y": 640,
+     "from": 1
+    },
+    {
+     "k": "bird",
+     "x": 800,
+     "y": 400,
+     "from": 2
+    },
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 230,
+     "from": 2
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "text": "Regarde ! Il mange les graines. Il a l'air content !",
+   "stage": 2,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "shell",
+     "x": 640,
+     "y": 640,
+     "from": 1
+    },
+    {
+     "k": "bird",
+     "x": 700,
+     "y": 560,
+     "from": 2
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.4,
+     "k": "ding"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Il chante pour nous dire merci. Piou piou !",
+   "stage": 2,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "shell",
+     "x": 640,
+     "y": 640,
+     "from": 1
+    },
+    {
+     "k": "bird",
+     "x": 700,
+     "y": 560,
+     "from": 2
+    },
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 230,
+     "from": 2
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "text": "Quand on est gentil avec les animaux, ils sont heureux. Et nous aussi.",
+   "stage": 2,
+   "cast": [
+    {
+     "n": "maman",
+     "x": 260,
+     "f": 1
+    },
+    {
+     "n": "lulu",
+     "x": 640,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 980,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "text": "Merci Maman ! Demain, nous reviendrons voir notre ami !",
+   "stage": 2,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 420,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "confetti": true
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! Être gentil, c'est magique. À demain pour une nouvelle aventure !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou",
+    "maman"
+   ]
+  }
+ ]
+}
