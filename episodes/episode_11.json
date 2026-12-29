@@ -1,0 +1,479 @@
+{
+ "number": 11,
+ "title": "Le mot magique",
+ "seed": 11,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode onze : le mot magique !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 11 · Le mot magique",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "living",
+   "text": "Bonjour mes amis ! Aujourd'hui, nous jouons dans le salon !",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1,
+     "wave": true
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "living",
+   "text": "Oh, un beau livre ! Je le veux, je le veux !",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "book",
+     "x": 640,
+     "y": 560,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "living",
+   "text": "Attends, Titou ! Tu as oublié le mot magique !",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "book",
+     "x": 640,
+     "y": 560,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "living",
+   "text": "Le mot magique ? Quel mot magique, Lulu ?",
+   "stage": 0,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 640,
+     "y": 250,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "living",
+   "text": "C'est « s'il te plaît », mes chéris. Avec ce mot, tout devient plus doux.",
+   "stage": 1,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 640,
+     "y": 250,
+     "from": 1
+    },
+    {
+     "k": "heart",
+     "x": 900,
+     "y": 250,
+     "from": 1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "ding"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "living",
+   "text": "Lulu, s'il te plaît, je peux regarder le livre avec toi ?",
+   "stage": 1,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "book",
+     "x": 640,
+     "y": 560,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "living",
+   "text": "Oui ! Bien sûr, Titou ! Viens, on le lit ensemble !",
+   "stage": 1,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "book",
+     "x": 640,
+     "y": 560,
+     "from": 0
+    },
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "living",
+   "text": "Waouh ! Quand on dit s'il te plaît, tout le monde sourit !",
+   "stage": 1,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "living",
+   "text": "Il y a un autre mot magique, Titou. Tu le connais ?",
+   "stage": 2,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "living",
+   "text": "Euh… Oh oui ! C'est merci ! Merci, Lulu !",
+   "stage": 2,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "living",
+   "text": "S'il te plaît, merci, c'est magique, ça fait plaisir, et c'est tout joli !",
+   "stage": 2,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    },
+    {
+     "k": "heart",
+     "x": 900,
+     "y": 250,
+     "from": 2
+    }
+   ],
+   "song": true
+  },
+  {
+   "who": "titou",
+   "scene": "living",
+   "text": "S'il te plaît, merci, c'est magique, on le dit tous les jours, avec un grand sourire !",
+   "stage": 2,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    },
+    {
+     "k": "heart",
+     "x": 900,
+     "y": 250,
+     "from": 2
+    }
+   ],
+   "song": true
+  },
+  {
+   "who": "maman",
+   "scene": "living",
+   "text": "Maintenant, qui veut un bon goûter ? Il faut demander avec le mot magique !",
+   "stage": 2,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "living",
+   "text": "Oui, s'il te plaît, Maman ! Et merci beaucoup !",
+   "stage": 2,
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "confetti": true
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! Les mots magiques rendent les autres heureux. À demain pour un nouvel épisode. Abonnez-vous !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou",
+    "maman"
+   ]
+  }
+ ]
+}
