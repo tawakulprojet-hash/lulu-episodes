@@ -1,0 +1,514 @@
+{
+ "number": 12,
+ "title": "Le doudou perdu",
+ "seed": 12,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode douze : le doudou perdu !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 12 · Le doudou perdu",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Bonjour mes amis ! Aujourd'hui, nous jouons dans la chambre !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Oh non… Où est mon doudou ? Je ne le trouve plus !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Ton doudou ? Ne pleure pas, Titou ! Qu'est-ce qui se passe ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Je l'ai perdu ! Il est tout doux, et je l'aime tellement !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "stage": 1,
+   "text": "Oh, mon chéri ! Respire doucement. On va chercher ensemble.",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 1,
+   "text": "Oui ! Regarde, Titou ! On cherche sous le lit !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "stage": 1,
+   "text": "Hé ! Il n'y a rien ici… Seulement un livre !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "book",
+     "x": 640,
+     "y": 560,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "stage": 1,
+   "text": "Et dans le coffre à jouets ? Tu as regardé ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "book",
+     "x": 640,
+     "y": 560,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 2,
+   "text": "Oh ! Waouh ! Je vois quelque chose de doux et de gris !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "ding"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "stage": 2,
+   "text": "Mon doudou ! Il était caché derrière le coussin !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    },
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "stage": 2,
+   "text": "Merci, Lulu ! Merci, Maman ! Vous m'avez bien aidé !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "stage": 2,
+   "text": "Quand on est triste, on peut demander de l'aide. Et ça va déjà mieux !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 2,
+   "text": "On chante pour Titou et son doudou ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 2,
+   "text": "Doudou, doudou, tout doux, tout doux, on te cherche partout, on te retrouve, c'est doux !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    }
+   ],
+   "song": true
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "stage": 2,
+   "text": "Doudou, doudou, tout doux, tout doux, avec mes amis, je n'ai plus peur du tout !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    }
+   ],
+   "song": true
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 2,
+   "text": "Un gros câlin, Titou ? Oui ! Ensemble, c'est mieux !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 250,
+     "from": 2
+    }
+   ],
+   "confetti": true
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! Quand on est triste, on demande de l'aide, et ensemble, on retrouve le sourire. À demain pour un nouvel épisode. Abonnez-vous !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou",
+    "maman"
+   ]
+  }
+ ]
+}
