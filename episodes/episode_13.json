@@ -1,0 +1,464 @@
+{
+ "number": 13,
+ "title": "Le pique-nique",
+ "seed": 13,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode treize : le pique-nique !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 13 · Le pique-nique",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Bonjour mes amis ! Aujourd'hui, nous faisons un pique-nique dans le jardin !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "butterfly",
+     "x": 900,
+     "y": 220,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Oh ! Regarde, Lulu ! Il y a une belle pomme rouge !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "flower",
+     "x": 640,
+     "y": 600,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 0,
+   "text": "Oui ! Moi, j'ai un gros gâteau. Tu en veux un morceau, Titou ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 1,
+   "text": "Oh oui, merci ! Mais… qui arrive là-bas ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "bird",
+     "x": 1000,
+     "y": 200,
+     "from": 1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "stage": 1,
+   "text": "Bonjour ! Regardez, un petit oiseau a faim. Que fait-on ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "bird",
+     "x": 1000,
+     "y": 200,
+     "from": 1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 1,
+   "text": "On partage, Maman ! Je donne des miettes à l'oiseau !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "bird",
+     "x": 800,
+     "y": 420,
+     "from": 1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 2,
+   "text": "Moi aussi ! Tiens, petit oiseau, voici un bout de pomme !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "bird",
+     "x": 800,
+     "y": 420,
+     "from": 1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "stage": 2,
+   "text": "Waouh ! Vous êtes très gentils. Et regardez ce que fait l'oiseau !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 800,
+     "y": 200,
+     "from": 2
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 2,
+   "text": "Il chante ! Oh, c'est joli ! Chantons avec lui !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 220,
+     "from": 2
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 3,
+   "text": "Partager, partager, c'est bon de donner, un petit morceau, et tout le monde est content !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 220,
+     "from": 2
+    }
+   ],
+   "song": true
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 3,
+   "text": "Partager, partager, avec mes amis, on rit, on mange, et on est tous réunis !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 220,
+     "from": 2
+    }
+   ],
+   "song": true,
+   "confetti": true
+  },
+  {
+   "who": "maman",
+   "scene": "garden",
+   "stage": 4,
+   "text": "Et toi, Titou, as-tu encore faim ? Il reste un morceau de gâteau !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "garden",
+   "stage": 4,
+   "text": "Oui ! Merci, Lulu ! C'est le meilleur pique-nique du monde !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "rainbow",
+     "x": 640,
+     "y": 200,
+     "from": 4
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "garden",
+   "stage": 4,
+   "text": "Un gros câlin pour tout le monde ? Oui !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "rainbow",
+     "x": 640,
+     "y": 200,
+     "from": 4
+    }
+   ]
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! Quand on partage, tout le monde est content. À demain pour un nouvel épisode. Abonnez-vous !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou",
+    "maman"
+   ]
+  }
+ ]
+}
