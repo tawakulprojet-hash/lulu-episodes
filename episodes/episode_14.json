@@ -1,0 +1,471 @@
+{
+ "number": 14,
+ "title": "Les dents qui brillent",
+ "seed": 14,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode quatorze : les dents qui brillent !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 14 · Les dents qui brillent",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Bonsoir Titou ! Oh là là, je suis tellement fatiguée !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 380,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Moi aussi, Lulu ! Je veux dormir tout de suite !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 380,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Attendez, mes lapins ! Avez-vous oublié quelque chose ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Hmm... Mon doudou ? Non, il est là !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Non, non ! Regardez vos dents ! Il faut les brosser !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 640,
+     "y": 200,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Oh non ! Pas ce soir ! Je suis trop fatigué !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Les petits microbes adorent les dents sales ! Tu veux qu'ils restent ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Des microbes ? Beurk ! Non, merci ! Vite, la brosse à dents !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "boing"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Une chanson pour brosser ! Brosse, brosse, brosse, en haut, en bas ! Brosse, brosse, brosse, tout doux, tout doux !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 380,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "song": true,
+   "props": [
+    {
+     "k": "star",
+     "x": 400,
+     "y": 220,
+     "from": 0
+    },
+    {
+     "k": "star",
+     "x": 880,
+     "y": 260,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Tralala ! Je brosse devant, je brosse derrière ! Regarde, Lulu !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 380,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "song": true,
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Waouh ! Tes dents brillent comme des étoiles !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 380,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 860,
+     "y": 200,
+     "from": 0
+    },
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 240,
+     "from": 0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "k": "ding"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Merci ! Et les tiennes aussi, Lulu ! Elles sont toutes blanches !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 380,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 860,
+     "f": -1
+    }
+   ],
+   "confetti": true
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Bravo, mes lapins ! Vous voulez une dernière surprise ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Oui ! Oui ! Quelle surprise ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "maman",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Un gros bisou de bonne nuit ! Fais de beaux rêves !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 200,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Bonne nuit, Maman ! Bonne nuit, Lulu !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "bedroom",
+   "stage": 0,
+   "text": "Le soir, on se brosse les dents, et on a un sourire qui brille !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "maman",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 640,
+     "y": 200,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! Des dents propres, un sourire heureux. À demain pour un nouvel épisode. Abonnez-vous !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou",
+    "maman"
+   ]
+  }
+ ]
+}
