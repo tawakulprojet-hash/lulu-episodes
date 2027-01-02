@@ -1,0 +1,535 @@
+{
+ "number": 15,
+ "title": "Les couleurs magiques",
+ "seed": 15,
+ "gap": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Le Monde de Lulu. Épisode quinze : les couleurs magiques !",
+   "title": "Le Monde de Lulu",
+   "subtitle": "Épisode 15 · Les couleurs magiques",
+   "chars": [
+    "lulu",
+    "titou"
+   ],
+   "sfx": [
+    {
+     "at": 0.02,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "prof",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Bonjour, mes petits lapins ! Aujourd'hui, nous allons faire de la peinture !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Oh oui ! Quelle couleur je peux prendre ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "prof",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Je vous donne trois couleurs : du rouge, du jaune et du bleu.",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Seulement trois ? Mais je veux du vert et de l'orange !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "prof",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Attention, c'est magique ! Mélangez deux couleurs, et regardez bien !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "star",
+     "x": 640,
+     "y": 200,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Hmm... Je mets du jaune avec du bleu. Oh ! Qu'est-ce qui se passe ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.5,
+     "k": "poof"
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Waouh ! Le jaune et le bleu font du vert ! C'est comme l'herbe !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "k": "ding"
+    }
+   ],
+   "props": [
+    {
+     "k": "flower",
+     "x": 400,
+     "y": 220,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Et si je mélange le rouge avec le jaune ? Regarde, Titou !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Oh ! Du orange ! Comme une carotte ! Miam !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "k": "pop"
+    }
+   ]
+  },
+  {
+   "who": "prof",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Et le rouge avec le bleu ? Qui veut essayer ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Moi, moi ! Tadaaa ! Du violet ! Comme un raisin !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "tada"
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Une chanson pour les couleurs ! Rouge et jaune, orange ! Jaune et bleu, vert ! Rouge et bleu, violet ! Les couleurs dansent, c'est magique !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "song": true,
+   "props": [
+    {
+     "k": "star",
+     "x": 400,
+     "y": 220,
+     "from": 0
+    },
+    {
+     "k": "star",
+     "x": 880,
+     "y": 260,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Tralala ! Je peins un arc-en-ciel, regarde ! Il y a toutes les couleurs !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "song": true,
+   "props": [
+    {
+     "k": "rainbow",
+     "x": 640,
+     "y": 200,
+     "from": 0
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "k": "whoosh"
+    }
+   ]
+  },
+  {
+   "who": "prof",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Bravo, mes lapins ! Quelle belle peinture ! Vous êtes de vrais artistes !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "confetti": true
+  },
+  {
+   "who": "lulu",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Merci, Madame ! On peut la donner à Maman ?",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 640,
+     "y": 200,
+     "from": 0
+    }
+   ]
+  },
+  {
+   "who": "prof",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Bien sûr ! Elle va adorer !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "titou",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Et moi, j'ai appris un secret : deux couleurs font une nouvelle couleur !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "lulu",
+   "scene": "classroom",
+   "stage": 0,
+   "text": "Quand on mélange, on découvre de belles surprises ! Et quand on partage, c'est encore plus beau !",
+   "cast": [
+    {
+     "n": "lulu",
+     "x": 330,
+     "f": 1
+    },
+    {
+     "n": "titou",
+     "x": 640,
+     "f": -1
+    },
+    {
+     "n": "prof",
+     "x": 950,
+     "f": -1
+    }
+   ]
+  },
+  {
+   "who": "narr",
+   "scene": "title",
+   "text": "Bravo Lulu et Titou ! Trois couleurs, et mille surprises. À demain pour un nouvel épisode. Abonnez-vous !",
+   "title": "À demain !",
+   "subtitle": "Le Monde de Lulu",
+   "chars": [
+    "lulu",
+    "titou"
+   ]
+  }
+ ]
+}
